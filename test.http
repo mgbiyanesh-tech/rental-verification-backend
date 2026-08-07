@@ -1,0 +1,9 @@
+POST http://localhost:5000/api/properties
+Content-Type: application/json
+
+{
+  "title": "2 Bedroom Apartment in Bole",
+  "location": "Addis Ababa, Bole",
+  "price": 25000,
+  "isVerified": true
+}
